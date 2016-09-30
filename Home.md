@@ -1,9 +1,5 @@
 ## Welcome to Sang-Wook's GDT Wiki!
 
-##### Ongoing Work
-- [Current Work](https://github.com/sangwook236/general-development-and-testing/wiki/Current-Work)
-- [To-Do List](https://github.com/sangwook236/general-development-and-testing/wiki/To-Do-List)
-
 ##### Research & Development
 - [Research in Progress](https://github.com/sangwook236/general-development-and-testing/wiki/Research-in-Progress)
 - [Research Notes](https://github.com/sangwook236/general-development-and-testing/wiki/Research-Notes)
