@@ -51,4 +51,4 @@
 * MDP/POMDP
 
 ### References
-* [Assignment Problem](https://github.com/sangwook236/documentation/wiki/Assignment-Problem)
+* [Assignment Problem](https://github.com/sangwook236/general-development-and-testing/wiki/Assignment-Problem)

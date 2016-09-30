@@ -17,7 +17,7 @@
 ##### Problem Statement
 * Figure 1
 
-![Figure 1](https://github.com/sangwook236/documentation/wiki/images/Tethered_Robot_fig1.png)
+![Figure 1](https://github.com/sangwook236/general-development-and-testing/wiki/images/Tethered_Robot_fig1.png)
 
 * Assumptions
   * Torques exerted on the object by drag or friction forces can be ignored.
@@ -33,7 +33,7 @@
 
 * Figure 3
 
-![Figure 3](https://github.com/sangwook236/documentation/wiki/images/Tethered_Robot_fig3.png)
+![Figure 3](https://github.com/sangwook236/general-development-and-testing/wiki/images/Tethered_Robot_fig3.png)
 
 Assuming: ![assumption 0](http://latex.codecogs.com/gif.latex?%5Ctheta_L%20%3D%20%5Cpi/2%2C%20%5Ctheta_R%20%3D%20%5Cpi/2%2C%20%5Ctheta_B%20%3D%200%2C%20F_B) is given
 
@@ -56,7 +56,7 @@ Assuming: ![assumption 0](http://latex.codecogs.com/gif.latex?%5Ctheta_L%20%3D%2
 
 * Figure 4
 
-![Figure 4](https://github.com/sangwook236/documentation/wiki/images/Tethered_Robot_fig4.png)
+![Figure 4](https://github.com/sangwook236/general-development-and-testing/wiki/images/Tethered_Robot_fig4.png)
 
 Problem #1 (original problem)
 
@@ -160,7 +160,7 @@ Problem #1 (original problem)
 
 * Figure 5
 
-![Figure 5](https://github.com/sangwook236/documentation/wiki/images/Tethered_Robot_fig5.png)
+![Figure 5](https://github.com/sangwook236/general-development-and-testing/wiki/images/Tethered_Robot_fig5.png)
 
 * Problem #2
   * +x axis denotes the motion direction of each object 
@@ -259,7 +259,7 @@ Problem #1 (original problem)
 ##### Problem Statement [Part-1]
 * Figure 2
 
-![Figure 2](https://github.com/sangwook236/documentation/wiki/images/Tethered_Robot_fig2.png)
+![Figure 2](https://github.com/sangwook236/general-development-and-testing/wiki/images/Tethered_Robot_fig2.png)
 
 * Assumption
   * This is an uniform circular motion: the robot traverse at constant speed.
