@@ -1,0 +1,17 @@
+== General Formatting ==
+* Formatting: https://www.mediawiki.org/wiki/Help:Formatting
+* Links: https://www.mediawiki.org/wiki/Help:Links
+* Lists: https://www.mediawiki.org/wiki/Help:Lists
+* Images: https://www.mediawiki.org/wiki/Help:Images
+* Tables: https://www.mediawiki.org/wiki/Help:Tables
+
+== Images ==
+* Link Images to GitHub Wiki
+:: e.g.) <nowiki>[[images/image.png]]</nowiki>
+
+== Math Formula ==
+* Display a formula: [https://meta.wikimedia.org/wiki/Help:Displaying_a_formula]
+:: <math>\alpha</math>
+:: <math>f(x) = x^2\,</math>
+:: <math>\sqrt{2}</math>
+:: <math>\sqrt{1-e^2}</math>
