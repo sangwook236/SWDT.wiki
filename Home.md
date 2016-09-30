@@ -1,4 +1,4 @@
-## Welcome to Sang-Wook's GDT wiki!
+## Welcome to Sang-Wook's GDT Wiki!
 
 ##### Ongoing Work
 - [Current Work](https://github.com/sangwook236/documentation/wiki/Current-Work)
