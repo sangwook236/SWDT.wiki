@@ -1,4 +1,4 @@
-## Welcome to Sang-Wook's GDT Wiki!
+## Welcome to Sang-Wook's Wiki!
 
 ##### Research & Development
 - [Research in Progress](https://github.com/sangwook236/general-development-and-testing/wiki/Research-in-Progress)
