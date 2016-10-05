@@ -1,7 +1,6 @@
 ## Welcome to Sang-Wook's Wiki!
 
 ##### Research & Development
-- [Research in Progress](https://github.com/sangwook236/general-development-and-testing/wiki/Research-in-Progress)
 - [Research Notes](https://github.com/sangwook236/general-development-and-testing/wiki/Research-Notes)
 - [Technical Notes](https://github.com/sangwook236/general-development-and-testing/wiki/Technical-Notes)
 
@@ -13,7 +12,7 @@
 
 ##### Tips
 - [Software Development](https://github.com/sangwook236/general-development-and-testing/wiki/Tips-Software-Development)
-- [System Platform & OS](https://github.com/sangwook236/general-development-and-testing/wiki/Tips-System-Platform-and-OS)
+- [System Platform and OS](https://github.com/sangwook236/general-development-and-testing/wiki/Tips-System-Platform-and-OS)
 - [Hardware](https://github.com/sangwook236/general-development-and-testing/wiki/Tips-Hardware)
 - [Miscellaneous](https://github.com/sangwook236/general-development-and-testing/wiki/Tips-Miscellaneous)
 
