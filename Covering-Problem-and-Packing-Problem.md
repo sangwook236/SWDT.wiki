@@ -21,7 +21,4 @@
 ### c.f.
 #### [Duality (Wikipedia)](https://en.wikipedia.org/wiki/Duality_(optimization))
 * The solution to the dual problem provides a lower bound to the solution of the primal (minimization) problem.
-* However in general the optimal values of the primal and dual problems need not be equal.
-* Their difference is called the duality gap. For convex optimization problems, the duality gap is zero under a constraint qualification condition.
-
-***
+* However in general the optimal values of the primal and dual problems need not be equal. Their difference is called the duality gap. For convex optimization problems, the duality gap is zero under a constraint qualification condition.
