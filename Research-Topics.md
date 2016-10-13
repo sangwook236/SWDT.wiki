@@ -3,7 +3,7 @@
 - [Confidence Estimation](https://github.com/sangwook236/general-development-and-testing/wiki/Confidence-Estimation)
 - [Correspondence Problem](https://github.com/sangwook236/general-development-and-testing/wiki/Correspondence-Problem)
 - [Assignment Problem](https://github.com/sangwook236/general-development-and-testing/wiki/Assignment-Problem)
-- [Resource Allocation](https://github.com/sangwook236/general-development-and-testing/wiki/Resource-Allocation)
+- [Covering Problem and Packing Problem](https://github.com/sangwook236/general-development-and-testing/wiki/Covering-Problem-and-Packing-Problem)
 
 ## Personal Research
 #### Data Analysis and Nonlinear Dimensionality Reduction
