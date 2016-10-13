@@ -1,22 +1,24 @@
 ## Welcome to Sang-Wook's Wiki!
 
-##### Research & Development
+### Research & Development
 - [Research Notes](https://github.com/sangwook236/general-development-and-testing/wiki/Research-Notes)
 - [Technical Notes](https://github.com/sangwook236/general-development-and-testing/wiki/Technical-Notes)
 
+<!-- -->
+
 - [Research Topics](https://github.com/sangwook236/general-development-and-testing/wiki/Research-Topics)
 
-##### Business
+### Business
 - [Business in Progress](https://github.com/sangwook236/general-development-and-testing/wiki/Business-in-Progress)
 - [Business Notes](https://github.com/sangwook236/general-development-and-testing/wiki/Business-Notes)
 
-##### Tips
+### Tips
 - [Software Development](https://github.com/sangwook236/general-development-and-testing/wiki/Tips-Software-Development)
 - [System Platform and OS](https://github.com/sangwook236/general-development-and-testing/wiki/Tips-System-Platform-and-OS)
 - [Hardware](https://github.com/sangwook236/general-development-and-testing/wiki/Tips-Hardware)
 - [Miscellaneous](https://github.com/sangwook236/general-development-and-testing/wiki/Tips-Miscellaneous)
 
-##### Usage
+### Usage
 - [General](https://github.com/sangwook236/general-development-and-testing/wiki/Usage-General)
 - [Markdown](https://github.com/sangwook236/general-development-and-testing/wiki/Usage-Markdown)
 - [MediaWiki](https://github.com/sangwook236/general-development-and-testing/wiki/Usage-MediaWiki)
