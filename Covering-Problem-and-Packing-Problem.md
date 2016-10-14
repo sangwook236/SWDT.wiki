@@ -10,7 +10,9 @@
 
 ### [Packing problem (Wikipedia)](https://en.wikipedia.org/wiki/Packing_problems)
 * Geometric packing problem
-* Numerical packing problem: resource allocation problem, [knapsack problem](https://en.wikipedia.org/wiki/Knapsack_problem)
+* Numerical packing problem
+  * Resource allocation problem
+  * [Knapsack problem](https://en.wikipedia.org/wiki/Knapsack_problem)
 
 <!-- -->
 
