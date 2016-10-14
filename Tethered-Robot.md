@@ -1,14 +1,14 @@
 ##### Properties of Pulley-Rope Systems
 * For a mass-less pulley
-  * [ref] [Pulleys (OpenStax CNX)](http://cnx.org/contents/55cad73a-1c7a-4924-a556-473cba16e0a6@20/Pulleys)
+  * REF [site] >> [Pulleys (OpenStax CNX)](http://cnx.org/contents/55cad73a-1c7a-4924-a556-473cba16e0a6@20/Pulleys)
   * Mass-less pulley is characterized by the fact that it does not affect the magnitude of tension in the string. It means that tensions in the string on either side of the pulley remains same. In general, **a "mass-less" pulley changes the direction of force (tension) without any change in magnitude**.
 * For a pulley of finite mass
-  * [ref] [Pulley in Rolling (OpenStax CNX)](http://cnx.org/contents/b93609b0-87f0-4bd0-9dce-b27ed2c50376@3/Pulley-in-rolling)
+  * REF [site] >> [Pulley in Rolling (OpenStax CNX)](http://cnx.org/contents/b93609b0-87f0-4bd0-9dce-b27ed2c50376@3/Pulley-in-rolling)
   * A pulley of finite mass, on the other hand, may rotate, fulfilling the condition of rolling. In this case, the length of rope/string released from the pulley is equal to the distance covered by a point on the rim.
   * **If the rolling is accelerated, there is friction between the pulley surface and the string/rope**, passing over it, enabling the pulley to accelerate/decelerate in rotation.
   * Evidently, **the acceleration of pulley of finite mass will be associated with a net force on the pulley**. This, in turn, means that the tension in the string are not same as in the case of "mass-less" pulley.
 * For a moving pulley
-  * [ref] [Working with Moving Pulleys (OpenStax CNX)](http://cnx.org/contents/533b91f5-e85c-4e59-b136-12c1bd5c4322@6/Working-with-moving-pulleys)
+  * REF [site] >> [Working with Moving Pulleys (OpenStax CNX)](http://cnx.org/contents/533b91f5-e85c-4e59-b136-12c1bd5c4322@6/Working-with-moving-pulleys)
   * Moving pulley differs to static pulley in one important respect. The displacements of pulley and block, which is attached to the string passing over it, may not be same.
   * The accelerations of the blocks connected with a single string passing over a static pulley has equal magnitudes of accelerations, which are oppositely directed. **This sense of oppositely directed acceleration, however, is not valid with moving pulley**.
 
@@ -17,7 +17,7 @@
 ##### Problem Statement
 * Figure 1
 
-![Figure 1](https://github.com/sangwook236/general-development-and-testing/wiki/images/Tethered_Robot_fig1.png)
+![Figure 1](https://github.com/sangwook236/GDT/wiki/images/Tethered_Robot_fig1.png)
 
 * Assumptions
   * Torques exerted on the object by drag or friction forces can be ignored.
@@ -33,7 +33,7 @@
 
 * Figure 3
 
-![Figure 3](https://github.com/sangwook236/general-development-and-testing/wiki/images/Tethered_Robot_fig3.png)
+![Figure 3](https://github.com/sangwook236/GDT/wiki/images/Tethered_Robot_fig3.png)
 
 Assuming: ![assumption 0](http://latex.codecogs.com/gif.latex?%5Ctheta_L%20%3D%20%5Cpi/2%2C%20%5Ctheta_R%20%3D%20%5Cpi/2%2C%20%5Ctheta_B%20%3D%200%2C%20F_B) is given
 
@@ -56,7 +56,7 @@ Assuming: ![assumption 0](http://latex.codecogs.com/gif.latex?%5Ctheta_L%20%3D%2
 
 * Figure 4
 
-![Figure 4](https://github.com/sangwook236/general-development-and-testing/wiki/images/Tethered_Robot_fig4.png)
+![Figure 4](https://github.com/sangwook236/GDT/wiki/images/Tethered_Robot_fig4.png)
 
 Problem #1 (original problem)
 
@@ -85,7 +85,7 @@ Problem #1 (original problem)
     * the concept of relative acceleration
 * Constraint #3
   * Use capstan equation
-    * [ref] [Capstan equation (Wikipedia)](https://en.wikipedia.org/wiki/Capstan_equation)
+    * REF [site] >> [Capstan equation (Wikipedia)](https://en.wikipedia.org/wiki/Capstan_equation)
     * (eqn 10) ![equation 10](http://latex.codecogs.com/gif.latex?T_R%20%3D%20T_L%20%5Ccdot%20e%5E%7B%5Cmu_O%20%5Ccdot%20%5Cleft%28%20%5Ctheta_L%20&plus;%20%5Ctheta_R%20%5Cright%29%7D)
 
 * The solution of problem #1 + constraint #1 + constraint #2
@@ -160,7 +160,7 @@ Problem #1 (original problem)
 
 * Figure 5
 
-![Figure 5](https://github.com/sangwook236/general-development-and-testing/wiki/images/Tethered_Robot_fig5.png)
+![Figure 5](https://github.com/sangwook236/GDT/wiki/images/Tethered_Robot_fig5.png)
 
 * Problem #2
   * +x axis denotes the motion direction of each object 
@@ -259,7 +259,7 @@ Problem #1 (original problem)
 ##### Problem Statement [Part-1]
 * Figure 2
 
-![Figure 2](https://github.com/sangwook236/general-development-and-testing/wiki/images/Tethered_Robot_fig2.png)
+![Figure 2](https://github.com/sangwook236/GDT/wiki/images/Tethered_Robot_fig2.png)
 
 * Assumption
   * This is an uniform circular motion: the robot traverse at constant speed.
