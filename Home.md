@@ -8,10 +8,6 @@
 
 - [Research Topics](https://github.com/sangwook236/SWDT/wiki/Research-Topics)
 
-### Business
-- [Business in Progress](https://github.com/sangwook236/SWDT/wiki/Business-in-Progress)
-- [Business Notes](https://github.com/sangwook236/SWDT/wiki/Business-Notes)
-
 ### Tips
 - [Software Development](https://github.com/sangwook236/SWDT/wiki/Tips-Software-Development)
 - [System Platform and OS](https://github.com/sangwook236/SWDT/wiki/Tips-System-Platform-and-OS)
