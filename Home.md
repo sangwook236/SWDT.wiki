@@ -1,4 +1,4 @@
-## Welcome to Sang-Wook's Wiki!
+## Welcome to SWDT Wiki!
 
 ### Research & Development
 - [Research Notes](https://github.com/sangwook236/SWDT/wiki/Research-Notes)
