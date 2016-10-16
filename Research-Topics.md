@@ -5,6 +5,10 @@
 - [Assignment Problem](https://github.com/sangwook236/SWDT/wiki/Assignment-Problem)
 - [Covering Problem and Packing Problem](https://github.com/sangwook236/SWDT/wiki/Covering-Problem-and-Packing-Problem)
 
+<!-- -->
+
+- [Optimization](https://github.com/sangwook236/SWDT/wiki/Optimization)
+
 ## Personal Research
 #### Data Analysis and Nonlinear Dimensionality Reduction
 - [Manifold Alignment](https://github.com/sangwook236/SWDT/wiki/Manifold-Alignment)
