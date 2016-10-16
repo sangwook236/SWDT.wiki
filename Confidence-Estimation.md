@@ -1,4 +1,4 @@
-## Confidence Measure
+### Confidence Measure
 
-## Confidence Estimation
+### Confidence Estimation
 - Maximum Confidence Estimation (MCE)
