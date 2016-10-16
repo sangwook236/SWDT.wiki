@@ -1,4 +1,10 @@
-## [Integer Programming](https://en.wikipedia.org/wiki/Integer_programming)
+## Combinatorial Optimization
+
+### Fundamental Problems
+- [Assignment Problem](https://github.com/sangwook236/SWDT/wiki/Assignment-Problem)
+- [Covering Problem and Packing Problem](https://github.com/sangwook236/SWDT/wiki/Covering-Problem-and-Packing-Problem)
+
+### [Integer Programming](https://en.wikipedia.org/wiki/Integer_programming)
 - [Integer Linear Programming (ILP)](https://en.wikipedia.org/wiki/Linear_programming#Integer_unknowns)
 - Mixed Integer Programming (MIP)
 
