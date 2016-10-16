@@ -1,4 +1,3 @@
-### References
 * [Transportation theory](https://en.wikipedia.org/wiki/Transportation_theory_(mathematics))
   * Monge and Kantorovich formulations
 
