@@ -1,5 +1,6 @@
 ## [Integer Programming](https://en.wikipedia.org/wiki/Integer_programming)
-- [Integer Linear Programming](https://en.wikipedia.org/wiki/Linear_programming#Integer_unknowns)
+- [Integer Linear Programming (ILP)](https://en.wikipedia.org/wiki/Linear_programming#Integer_unknowns)
+- Mixed Integer Programming (MIP)
 
 <!-- -->
 
