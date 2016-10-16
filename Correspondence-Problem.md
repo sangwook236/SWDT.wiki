@@ -1,4 +1,4 @@
-For Multi-sensor Data Fusion & CCA without Correspondence.
+For multi-sensor data fusion.
 
 ## Multiple Hypothesis Testing
 
