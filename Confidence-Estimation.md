@@ -1,4 +1,4 @@
-## 
+## Confidence Measure
 
-## Maximum Confidence Estimation (MCE)
-By Taemin Kim
+## Confidence Estimation
+- Maximum Confidence Estimation (MCE)
