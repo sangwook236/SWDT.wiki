@@ -11,19 +11,12 @@
 - [Confidence Estimation](https://github.com/sangwook236/SWDT/wiki/Confidence-Estimation)
 - [Correspondence Problem](https://github.com/sangwook236/SWDT/wiki/Correspondence-Problem)
 
-### Data Analysis and Nonlinear Dimensionality Reduction
-- [Manifold Alignment](https://github.com/sangwook236/SWDT/wiki/Manifold-Alignment)
-
-### Correspondence Problem
-For multi-sensor data fusion
-
-- [Multiple Hypothesis Testing (Multiple Comparisons)](https://github.com/sangwook236/SWDT/wiki/Multiple-Hypothesis-Testing)
-- [Confidence Estimation](https://github.com/sangwook236/SWDT/wiki/Confidence-Estimation)
-- [Manifold Alignment](https://github.com/sangwook236/SWDT/wiki/Manifold-Alignment)
-
 ### Knowledge Expansion
 - Knowledge Organization
 - Self-Learning
+
+### Data Analysis and Nonlinear Dimensionality Reduction
+- [Manifold Alignment](https://github.com/sangwook236/SWDT/wiki/Manifold-Alignment)
 
 ### Dynamical System Analysis
 - [Articulated Body Motion Analysis](https://github.com/sangwook236/SWDT/wiki/Articulated-Body-Motion-Analysis)
