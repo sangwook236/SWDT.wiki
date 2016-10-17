@@ -11,7 +11,7 @@
 ### Data Analysis and Nonlinear Dimensionality Reduction
 - [Manifold Alignment](https://github.com/sangwook236/SWDT/wiki/Manifold-Alignment)
 
-### Dynamical System Analysis
+### Dynamical Systems
 - [Articulated Body Motion Analysis](https://github.com/sangwook236/SWDT/wiki/Articulated-Body-Motion-Analysis)
 
 ## Research with Young-Ho Kim
