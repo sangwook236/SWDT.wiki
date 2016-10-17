@@ -1,4 +1,4 @@
-Covering problems and packing problems are dual problems.
+Covering problems and packing problems are dual.
 - Minimum set cover - Maximum set packing
 - Minimum vertex cover - Maximum matching
 - Minimum edge cover - Maximum independent set
