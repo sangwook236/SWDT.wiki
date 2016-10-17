@@ -2,10 +2,6 @@
 
 ### Research & Development
 - [Research Notes](https://github.com/sangwook236/SWDT/wiki/Research-Notes)
-- [Technical Notes](https://github.com/sangwook236/SWDT/wiki/Technical-Notes)
-
-<!-- -->
-
 - [Research Topics](https://github.com/sangwook236/SWDT/wiki/Research-Topics)
 
 ### Tips
