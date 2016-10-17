@@ -3,6 +3,8 @@
 
 ## Mathematical Modeling
 - [Algebraic modeling language (AML)](https://en.wikipedia.org/wiki/Algebraic_modeling_language)
+	- [A Mathematical Programming Language (AMPL)](https://en.wikipedia.org/wiki/AMPL)
+	- [General Algebraic Modeling System (GAMS)](https://en.wikipedia.org/wiki/General_Algebraic_Modeling_System)
 - [Mathematical programming system (MPS)](https://en.wikipedia.org/wiki/MPS_(format))
 
 ## Mathematical Terms
