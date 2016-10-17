@@ -13,8 +13,8 @@ Covering problems and packing problems are dual.
 - Geometric packing problem
     - [Bin packing problem](https://en.wikipedia.org/wiki/Bin_packing_problem)
 - Numerical packing problem
-	- Resource allocation problem
 	- [Knapsack problem](https://en.wikipedia.org/wiki/Knapsack_problem)
+	- Resource allocation problem
 
 <!-- -->
 
