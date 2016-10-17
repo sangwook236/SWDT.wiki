@@ -7,7 +7,11 @@ Covering problems and packing problems are dual.
 - [Set cover problem](https://en.wikipedia.org/wiki/Set_cover_problem)
 - [Vertex cover problem](https://en.wikipedia.org/wiki/Vertex_cover)
 - [Edge cover problem](https://en.wikipedia.org/wiki/Edge_cover)
+
+<!-- -->
+
 - [Path cover problem](https://en.wikipedia.org/wiki/Path_cover)
+- [Clique cover problem](https://en.wikipedia.org/wiki/Clique_cover)
 
 ### [Packing problem](https://en.wikipedia.org/wiki/Packing_problems)
 - Geometric packing problem
