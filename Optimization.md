@@ -2,7 +2,7 @@
 
 ### Fundamental problems
 - [Assignment problem](https://github.com/sangwook236/SWDT/wiki/Assignment-Problem)
-- [Covering Problem and packing problem](https://github.com/sangwook236/SWDT/wiki/Covering-Problem-and-Packing-Problem)
+- [Covering problem and packing problem](https://github.com/sangwook236/SWDT/wiki/Covering-Problem-and-Packing-Problem)
 
 ### [Integer programming](https://en.wikipedia.org/wiki/Integer_programming)
 - [Integer linear programming (ILP)](https://en.wikipedia.org/wiki/Linear_programming#Integer_unknowns)
