@@ -1,12 +1,12 @@
 ## Welcome to SWDT Wiki!
 
 ### Research & Development
-- [Research Notes](https://github.com/sangwook236/SWDT/wiki/Research-Notes)
-- [Research Topics](https://github.com/sangwook236/SWDT/wiki/Research-Topics)
+- [Research notes](https://github.com/sangwook236/SWDT/wiki/Research-Notes)
+- [Research topics](https://github.com/sangwook236/SWDT/wiki/Research-Topics)
 
 ### Tips
-- [Software Development](https://github.com/sangwook236/SWDT/wiki/Tips-Software-Development)
-- [System Platform and OS](https://github.com/sangwook236/SWDT/wiki/Tips-System-Platform-and-OS)
+- [Software development](https://github.com/sangwook236/SWDT/wiki/Tips-Software-Development)
+- [System platform and OS](https://github.com/sangwook236/SWDT/wiki/Tips-System-Platform-and-OS)
 - [Hardware](https://github.com/sangwook236/SWDT/wiki/Tips-Hardware)
 - [Miscellaneous](https://github.com/sangwook236/SWDT/wiki/Tips-Miscellaneous)
 
