@@ -1,19 +1,19 @@
 ## Personal Research
-### Fundamental Research
-- [Multiple Hypothesis Testing](https://github.com/sangwook236/SWDT/wiki/Multiple-Hypothesis-Testing)
-- [Confidence Estimation](https://github.com/sangwook236/SWDT/wiki/Confidence-Estimation)
-- [Correspondence Problem](https://github.com/sangwook236/SWDT/wiki/Correspondence-Problem)
+### Fundamental research
+- [Multiple hypothesis testing](https://github.com/sangwook236/SWDT/wiki/Multiple-Hypothesis-Testing)
+- [Confidence estimation](https://github.com/sangwook236/SWDT/wiki/Confidence-Estimation)
+- [Correspondence problem](https://github.com/sangwook236/SWDT/wiki/Correspondence-Problem)
 
-### Knowledge Expansion
-- Knowledge Organization
-- Self-Learning
+### Knowledge expansion
+- Knowledge organization
+- Self-learning
 
-### Data Analysis and Nonlinear Dimensionality Reduction
-- [Manifold Alignment](https://github.com/sangwook236/SWDT/wiki/Manifold-Alignment)
+### Data analysis and nonlinear dimensionality reduction
+- [Manifold alignment](https://github.com/sangwook236/SWDT/wiki/Manifold-Alignment)
 
-### Dynamical Systems
-- [Articulated Body Motion Analysis](https://github.com/sangwook236/SWDT/wiki/Articulated-Body-Motion-Analysis)
+### Dynamical systems
+- [Articulated-body motion analysis](https://github.com/sangwook236/SWDT/wiki/Articulated-Body-Motion-Analysis)
 
 ## Research with Young-Ho Kim
-- [Tethered Robot](https://github.com/sangwook236/SWDT/wiki/Tethered-Robot)
-- [Task Allocation for Tethered Robots](https://github.com/sangwook236/SWDT/wiki/Task-Allocation-for-Tethered-Robots)
+- [Tethered robot](https://github.com/sangwook236/SWDT/wiki/Tethered-Robot)
+- [Task allocation for tethered robots](https://github.com/sangwook236/SWDT/wiki/Task-Allocation-for-Tethered-Robots)
