@@ -1,5 +1,5 @@
 ## Element Technologies
-- [Linear algebra](https://github.com/sangwook236/SWDT/wiki/Linear_algebra)
+- [Linear algebra](https://github.com/sangwook236/SWDT/wiki/Linear-Algebra)
 - [Optimization](https://github.com/sangwook236/SWDT/wiki/Optimization)
 
 ## Mathematical Modeling
