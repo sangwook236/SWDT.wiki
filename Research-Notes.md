@@ -6,7 +6,7 @@
 ## Element Technologies
 - [Linear algebra](https://github.com/sangwook236/SWDT/wiki/Linear-Algebra)
 - [Optimization](https://github.com/sangwook236/SWDT/wiki/Optimization)
-- [Probability and statistics](https://github.com/sangwook236/SWDT/wiki/Probability-and-Statistics)
+- [Decision and planning](https://github.com/sangwook236/SWDT/wiki/Decision-and-Planning)
 
 ## Mathematical Modeling
 - [Algebraic modeling language (AML)](https://en.wikipedia.org/wiki/Algebraic_modeling_language)
