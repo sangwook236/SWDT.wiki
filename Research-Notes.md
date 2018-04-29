@@ -9,7 +9,7 @@
 
 <!-- -->
 
-- [Decision and planning](https://github.com/sangwook236/SWDT/wiki/Decision-and-Planning)
+- [Decision theory](https://github.com/sangwook236/SWDT/wiki/Decision-Theory)
 
 ## Mathematical Modeling
 - [Algebraic modeling language (AML)](https://en.wikipedia.org/wiki/Algebraic_modeling_language)
