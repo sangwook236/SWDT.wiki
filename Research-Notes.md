@@ -5,6 +5,7 @@
 
 ## Element Technologies
 - [Linear algebra](https://github.com/sangwook236/SWDT/wiki/Linear-Algebra)
+- [Linear algebra](https://github.com/sangwook236/SWDT/wiki/Combinatorics)
 - [Optimization](https://github.com/sangwook236/SWDT/wiki/Optimization)
 
 <!-- -->
